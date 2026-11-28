@@ -669,7 +669,7 @@ page("consortium.html",
 
 # ============================================================ OPEN CALL
 FORM_URL = "https://forms.gle/m7oJUJEHzSUZhLde8"  # Cycle 2 application form
-CALLTEXT_URL = "https://docs.google.com/document/d/1a_L854_QkJXvDbpEakXlBKu9OujmOQEN/view"  # Cycle 2 call text
+CALLTEXT_URL = "https://docs.google.com/document/d/1rHP3d4KD7aiqQSwd3gTqJUlM2puqLBYJ/view"  # Cycle 2 call text
 
 opencall_body = f'''
 <section class="band-sangria on-dark" style="padding-top:clamp(56px,8vw,110px);padding-bottom:0">
